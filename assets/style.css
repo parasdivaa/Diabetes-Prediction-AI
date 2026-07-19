@@ -1,0 +1,201 @@
+
+/* Background */
+
+.stApp{
+    background:#F5F8FD;
+}
+
+/* Hero */
+
+.hero{
+    background:linear-gradient(135deg,#2563EB,#3B82F6);
+    color:white;
+    padding:45px;
+    border-radius:25px;
+    margin-bottom:25px;
+    box-shadow:0px 10px 30px rgba(0,0,0,.15);
+}
+
+/* Metric Cards */
+
+div[data-testid="metric-container"]{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    box-shadow:0px 10px 25px rgba(0,0,0,.08);
+
+    border-left:6px solid #2563EB;
+
+    transition:.3s;
+
+}
+
+div[data-testid="metric-container"]:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0px 15px 35px rgba(0,0,0,.15);
+
+}
+
+/* Buttons */
+
+.stButton>button{
+
+    width:100%;
+
+    background:#2563EB;
+
+    color:white;
+
+    border-radius:12px;
+
+    font-size:18px;
+
+    border:none;
+
+    padding:14px;
+
+}
+
+.stButton>button:hover{
+
+    background:#1D4ED8;
+
+}
+
+/* DataFrame */
+
+[data-testid="stDataFrame"]{
+
+    border-radius:20px;
+
+}
+
+/* Sidebar */
+
+section[data-testid="stSidebar"]{
+
+    background:#FFFFFF;
+
+}
+
+/* Plot */
+
+.js-plotly-plot{
+
+    border-radius:20px;
+
+}
+/* HERO */
+
+.hero{
+
+background:linear-gradient(135deg,#2563EB,#3B82F6);
+
+padding:45px;
+
+border-radius:25px;
+
+color:white;
+
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+margin-bottom:25px;
+
+}
+
+/* Metric */
+
+div[data-testid="metric-container"]{
+
+background:white;
+
+padding:20px;
+
+border-radius:20px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+border-left:5px solid #2563EB;
+
+}
+
+/* Hover */
+
+div[data-testid="metric-container"]:hover{
+
+transform:translateY(-6px);
+
+transition:.3s;
+
+}
+
+/* Buttons */
+
+.stButton>button{
+
+background:#2563EB;
+
+color:white;
+
+border-radius:15px;
+
+height:55px;
+
+font-size:18px;
+
+font-weight:bold;
+
+}
+
+/* Dataframe */
+
+[data-testid="stDataFrame"]{
+
+border-radius:20px;
+
+}
+
+/* Sidebar */
+
+section[data-testid="stSidebar"]{
+
+background:#F8FAFC;
+
+}
+
+/* Plot */
+
+.js-plotly-plot{
+
+border-radius:20px;
+
+}
+/* Loading Animation */
+
+@keyframes pulse {
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.05);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+.loading-logo{
+
+animation:pulse 1.5s infinite;
+
+}
